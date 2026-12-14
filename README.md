@@ -1,7 +1,10 @@
 # RIGS-Refiner
 
-RIGS-Refiner is a lightweight frozen-host prediction-space refinement plugin for polyp segmentation.
-This repository provides the training, evaluation, mask refinement, and dataset preparation code used for the paper.
+**Where does a segmentation mask need a second look?** A model might get the center of a polyp right but miss part of its edge. RIGS-Refiner estimates which regions are most likely to need correction and focuses its updates there.
+
+The original segmentation model stays frozen. A 519-parameter module works on its predictions, so researchers can study the effect of refinement without retraining the backbone.
+
+[Paper](https://arxiv.org/abs/2607.03058) · APSIPA ASC 2026 · Oral · [Refiner implementation](model/post_rigs_refiner.py)
 
 Install:
 
